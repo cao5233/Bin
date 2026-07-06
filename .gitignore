@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# 图标文件（由脚本生成，不需要版本控制）
+*.ico
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志文件
+*.txt
+
+# 虚拟环境
+venv/
+env/
+.venv/
